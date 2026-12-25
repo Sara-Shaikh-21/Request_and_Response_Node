@@ -1,0 +1,13 @@
+{
+  "name": "03_server_routes",
+  "version": "1.0.0",
+  "description": "Express server with orders and users routes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
