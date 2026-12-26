@@ -1,0 +1,13 @@
+{
+  "name": "04_Unkown_route",
+  "version": "1.0.0",
+  "description": "Express server with products, categories routes and a wildcard 404 handler",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
