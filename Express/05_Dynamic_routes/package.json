@@ -1,0 +1,13 @@
+{
+  "name": "05_Dynamic_routes",
+  "version": "1.0.0",
+  "description": "Express server with dynamic route and query parameters",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
