@@ -1,0 +1,13 @@
+{
+  "name": "Library",
+  "version": "1.0.0",
+  "description": "Library management API with Express Router",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
