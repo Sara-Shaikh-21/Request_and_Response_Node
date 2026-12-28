@@ -1,0 +1,13 @@
+{
+  "name": "07_Express_Router",
+  "version": "1.0.0",
+  "description": "Express server organized with express.Router",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
