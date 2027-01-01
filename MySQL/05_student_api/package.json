@@ -1,0 +1,16 @@
+{
+  "name": "05_student_api",
+  "version": "1.0.0",
+  "description": "Express API for student records using raw SQL with MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "verify": "node operations.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.0"
+  }
+}
