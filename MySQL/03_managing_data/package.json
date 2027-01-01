@@ -1,0 +1,16 @@
+{
+  "name": "03_managing_data",
+  "version": "1.0.0",
+  "description": "Express app with MySQL insert, update and delete endpoints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "verify": "node verifyCrud.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.0"
+  }
+}
