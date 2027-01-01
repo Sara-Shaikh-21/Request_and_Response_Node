@@ -1,0 +1,17 @@
+{
+  "name": "07_sequelize_crud",
+  "version": "1.0.0",
+  "description": "CRUD operations with Sequelize and MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "verify": "node operations.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.0",
+    "sequelize": "^6.37.8"
+  }
+}
