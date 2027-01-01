@@ -1,0 +1,17 @@
+{
+  "name": "09_appointment_app",
+  "version": "1.0.0",
+  "description": "Appointment booking app with Express, CORS and Sequelize",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.0",
+    "sequelize": "^6.37.8"
+  }
+}

@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS appointment_db;
+USE appointment_db;
+
+CREATE TABLE IF NOT EXISTS User (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  email VARCHAR(255) NOT NULL UNIQUE,
+  phone VARCHAR(20),
+  date VARCHAR(50),
+  time VARCHAR(20),
+  service VARCHAR(100)
+);
