@@ -1,0 +1,17 @@
+{
+  "name": "11_bus_booking_app",
+  "version": "1.0.0",
+  "description": "Bus booking app with Sequelize one-to-many associations and foreign keys",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.0",
+    "sequelize": "^6.37.8"
+  }
+}
